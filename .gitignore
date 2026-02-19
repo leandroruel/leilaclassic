@@ -7,4 +7,24 @@
 .Trashes
 ehthumbs.db
 Thumbs.db
-.shopify
+
+# Shopify CLI
+.shopify/
+
+# Shopify - settings_data contém dados específicos de ambiente (dev/prod)
+# Manter fora do git para evitar sobrescrever configurações do merchant
+config/settings_data.json
+
+# Node / build tools
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Build artifacts
+*.zip
