@@ -98,7 +98,7 @@
       },
       "block_order": ["heading", "paragraph", "email_form"],
       "settings": {
-        "color_scheme": "scheme-2",
+        "color_scheme": "scheme-1",
         "full_width": false,
         "padding_top": 64,
         "padding_bottom": 64

@@ -105,10 +105,14 @@ body {
   color: rgba(255,255,255,0.92) !important;
 }
 
-/* Botão CTA do hero — pill dourado */
-.banner__buttons .button--primary {
+/* Botão CTA do hero — pill dourado (border:none para zerar a borda branca do scheme-4) */
+.banner .banner__buttons .button,
+.banner .banner__buttons a.button,
+.banner .banner__buttons .button--primary {
   background-color: var(--lc-gold) !important;
-  border-color: var(--lc-gold) !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
   color: #1C1C1A !important;
   border-radius: 9999px !important;
   font-size: 1.1rem !important;
@@ -119,9 +123,11 @@ body {
   transition: background var(--lc-transition), transform var(--lc-transition) !important;
 }
 
-.banner__buttons .button--primary:hover {
+.banner .banner__buttons .button:hover,
+.banner .banner__buttons a.button:hover,
+.banner .banner__buttons .button--primary:hover {
   background-color: var(--lc-gold-hover) !important;
-  border-color: var(--lc-gold-hover) !important;
+  color: #1C1C1A !important;
   transform: scale(1.04);
 }
 
