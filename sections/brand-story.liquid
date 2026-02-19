@@ -1,0 +1,62 @@
+<section class="lc-brand-story">
+  <div class="lc-brand-story__inner">
+    {%- if section.settings.icon != blank -%}
+      <span class="lc-brand-story__icon" aria-hidden="true">{{ section.settings.icon }}</span>
+    {%- endif -%}
+
+    {%- if section.settings.heading != blank -%}
+      <h2 class="lc-brand-story__heading">{{ section.settings.heading }}</h2>
+    {%- endif -%}
+
+    {%- if section.settings.quote != blank -%}
+      <p class="lc-brand-story__quote">{{ section.settings.quote }}</p>
+    {%- endif -%}
+
+    {%- if section.settings.origin_text != blank -%}
+      <div class="lc-brand-story__origin">
+        <span class="lc-brand-story__origin-line"></span>
+        <span class="lc-brand-story__origin-text">{{ section.settings.origin_text }}</span>
+        <span class="lc-brand-story__origin-line"></span>
+      </div>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Brand Story",
+  "tag": "div",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "icon",
+      "label": "Ícone (emoji ou símbolo)",
+      "default": "✦"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Título",
+      "default": "The Art of Timeless Craftsmanship"
+    },
+    {
+      "type": "textarea",
+      "id": "quote",
+      "label": "Citação / texto principal",
+      "default": "\"At Leila Classic, we believe that luxury isn't just about labels; it's about the feel of signature silk against skin, the precision of a master tailor's stitch, and the quiet confidence of a woman who knows her worth.\""
+    },
+    {
+      "type": "text",
+      "id": "origin_text",
+      "label": "Texto de origem (ex: Founded in London)",
+      "default": "Founded in London"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Brand Story"
+    }
+  ]
+}
+{% endschema %}
