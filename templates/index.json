@@ -47,7 +47,7 @@
       "type": "featured-collection",
       "settings": {
         "title": "Featured Products",
-        "description": "Exceptional Craftsmanship for the Modern Wardrobe",
+        "description": "<p>Exceptional Craftsmanship for the Modern Wardrobe<\/p>",
         "heading_size": "h2",
         "collection": "all",
         "products_to_show": 4,
