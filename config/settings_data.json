@@ -3,6 +3,8 @@
   "presets": {
     "Default": {
       "logo_width": 120,
+      "brand_headline": "leila",
+      "brand_description": "<p>Elevating the modern woman's wardrobe with timeless silhouettes and premium fabrics since 2018.</p>",
       "color_schemes": {
         "scheme-1": {
           "settings": {
