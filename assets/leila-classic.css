@@ -105,14 +105,12 @@ body {
   color: rgba(255,255,255,0.92) !important;
 }
 
-/* Botão CTA do hero — pill dourado (border:none para zerar a borda branca do scheme-4) */
+/* Botão CTA do hero — pill dourado
+   Dawn usa box-shadow no :after para simular borda — zeramos tudo */
 .banner .banner__buttons .button,
-.banner .banner__buttons a.button,
-.banner .banner__buttons .button--primary {
+.banner .banner__buttons a.button {
   background-color: var(--lc-gold) !important;
   border: none !important;
-  outline: none !important;
-  box-shadow: none !important;
   color: #1C1C1A !important;
   border-radius: 9999px !important;
   font-size: 1.1rem !important;
@@ -123,9 +121,22 @@ body {
   transition: background var(--lc-transition), transform var(--lc-transition) !important;
 }
 
+/* :before — sombra do botão, forçar pill */
+.banner .banner__buttons .button::before,
+.banner .banner__buttons a.button::before {
+  border-radius: 9999px !important;
+  box-shadow: none !important;
+}
+
+/* :after — onde Dawn renderiza a borda branca via box-shadow */
+.banner .banner__buttons .button::after,
+.banner .banner__buttons a.button::after {
+  border-radius: 9999px !important;
+  box-shadow: none !important;
+}
+
 .banner .banner__buttons .button:hover,
-.banner .banner__buttons a.button:hover,
-.banner .banner__buttons .button--primary:hover {
+.banner .banner__buttons a.button:hover {
   background-color: var(--lc-gold-hover) !important;
   color: #1C1C1A !important;
   transform: scale(1.04);
